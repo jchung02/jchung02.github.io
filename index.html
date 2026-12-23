@@ -5,12 +5,37 @@
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta property="og:title" content="Joanie Hayoun Chung">
-    <meta property="og:description" content="Undergraduate researcher in causality-based data analytics and AI systems.">
-    <meta property="og:image" content="https://USERNAME.github.io/images/profile.jpeg">    
+    <meta name="description" content="Joanie Hayoun Chung, M.S. student in Statistics at Korea University and AI Scientist Intern at LG AI Research. Research on time-series forecasting, causality, and AI systems.">
+    <link rel="canonical" href="https://jchung02.github.io/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Joanie Hayoun Chung | Research">
+    <meta property="og:description" content="M.S. student at Korea University and AI Scientist Intern at LG AI Research. Time-series forecasting, causality, and AI systems.">
+    <meta property="og:url" content="https://jchung02.github.io/">
+    <meta property="og:image" content="https://jchung02.github.io/images/profile.jpg">
+    <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "mainEntity": {
+            "@type": "Person",
+            "name": "Joanie Hayoun Chung",
+            "alternateName": "Joanie Chung",
+            "url": "https://jchung02.github.io/",
+            "image": "https://jchung02.github.io/images/profile.jpg",
+            "description": "M.S. student in Statistics at Korea University and AI Scientist Intern at LG AI Research.",
+            "sameAs": [
+                "https://www.linkedin.com/in/joaniehayounchung/",
+                "https://github.com/jchung02",
+                "https://scholar.google.com/citations?user=8x82NLIAAAAJ&hl=en",
+                "https://aclanthology.org/people/joanie-hayoun-chung/"
+            ]
+        }
+    }
+    </script>
     <!-- Bootstrap CSS -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
-    <title>Joanie Hayoun Chung</title>
+    <title>Joanie Hayoun Chung | Research</title>
     <style type="text/css">
     img.profile {
 	border-radius: 50%;
@@ -43,23 +68,54 @@
 	    
     </style>
     <style>
-    .paper-thumbnail {
-        margin:10px;
-        width: 100%;       /* col-sm-4 안에서 꽉 차게 */
-        max-width: 300px;  /* 가로폭 최대치 통일 */
-        height: auto;      /* 비율 유지 */
-        object-fit: contain;
+    .paper-entry {
+        margin-bottom: 1rem;
+    }
+    .profile-navigation {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-top: 1rem;
+        font-size: 0.95rem;
+    }
+    .profile-navigation a {
+        color: #343a40;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+    .paper-entry:target {
+        border-left: 3px solid #007bff;
+        background: #f7f9fc;
+    }
+    .analytics-preferences {
+        margin: 2rem 0;
+        padding-top: 1rem;
+        border-top: 1px solid #e0e0e0;
+        font-size: 0.85rem;
+        color: #495057;
+    }
+    .analytics-preferences[data-pending="true"] {
+        position: fixed;
+        right: 1rem;
+        bottom: 1rem;
+        z-index: 10;
+        width: calc(100% - 2rem);
+        max-width: 420px;
+        margin: 0;
+        padding: 1rem;
+        background: #fff;
+        border: 1px solid #d6dbe0;
+        border-radius: 4px;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+    .analytics-preferences p {
+        margin: 0 0 0.5rem;
+    }
+    .analytics-preferences button {
+        margin-right: 0.25rem;
+        margin-bottom: 0.25rem;
     }
     </style>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-141257534-1"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'UA-141257534-1');
-    </script>
 </head>
 
 <body>
@@ -71,19 +127,25 @@
                 <div>
                     <div class="row">
                         <div class="col-sm-5">
-                            <img src="images/profile.jpg" alt="" class="figure-img img-fluid profile" style="margin:10px;">
+                            <img src="images/profile.jpg" alt="Joanie Hayoun Chung" class="figure-img img-fluid profile" style="margin:10px;">
                         </div>
                         <div class="col" style="margin-top: auto; margin-bottom: auto;">
                             <header>
-                                <h3 class="title">Joanie Hayoun Chung </h3>
-                                <h3 class="ttitle">Undergraduate Student <br/>
-                                Business & Statistics, Korea University<br/>
-                                jchung02@korea.ac.kr</h3>
+                                <h1 class="title">Joanie Hayoun Chung</h1>
+                                <p class="ttitle">M.S. Student in Statistics, Korea University<br/>
+                                AI Scientist Intern, LG AI Research<br/>
+                                <a href="mailto:jchung02@korea.ac.kr">jchung02@korea.ac.kr</a></p>
                                 <div class="links">
-                                    <a href="www.linkedin.com/in/joaniehayounchung" target="_blank" rel="noopener noreferrer">[LinkedIn]</a>
+                                    <a href="https://www.linkedin.com/in/joaniehayounchung/" target="_blank" rel="noopener noreferrer">[LinkedIn]</a>
                                     <a href="https://github.com/jchung02" target="_blank" rel="noopener noreferrer">[GitHub]</a>
+                                    <a href="https://scholar.google.com/citations?user=8x82NLIAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">[Google Scholar]</a>
                                     <a href="papers/resume_public_2603.pdf" target="_blank" rel="noopener noreferrer">[CV]</a>
                                 </div>
+                                <nav class="profile-navigation" aria-label="Page sections">
+                                    <a href="#about">About</a>
+                                    <a href="#experience">Experience</a>
+                                    <a href="#publications">Papers</a>
+                                </nav>
                             </header>
                         </div>
                     </div>
@@ -91,52 +153,107 @@
                 <!-- About Me -->
                 <hr>
                 <div>
-                    <h3 class="subtitle">About Me</h3>
+                    <h2 class="subtitle" id="about">About Me</h2>
                     <p class="lead">
-                        I am a M.S student in Statistics at Korea University.<br/>
+                        I am an M.S. student in Statistics at Korea University, where I also received my B.S. in Business Administration and Statistics in 2026.<br/>
                         I am a member of the <a href='https://agi.korea.ac.kr/'>AGI lab</a>, advised by <a href='https://www.sungbin-lim.net/'>Prof. Sungbin Lim</a>.<br/>
-                        My research interest lies in causality-based data analytics and AI systems.
+                        My research interests include time-series forecasting, time-series foundation models, causality-based data analytics, and AI systems.
                     </p>
                 </div>
+                <hr>
+                <section aria-labelledby="experience">
+                    <h2 class="subtitle" id="experience">Experience</h2>
+                    <p class="lead">
+                        <strong>AI Scientist Intern</strong>, LG AI Research <span class="text-muted">(Jun. 2026 – Present)</span><br/>
+                        Data Intelligence Lab, Business Intelligence AI<br/>
+                        Researching agentic systems for financial decision-making and multimodal learning for financial text and time-series data.
+                    </p>
+                    <p class="lead">
+                        <strong>Student Researcher / Intern</strong>, AGI Lab, Korea University <span class="text-muted">(Jan. 2025 – Feb. 2026)</span><br/>
+                        Research on causal discovery and LLM-based causal analysis under Prof. Sungbin Lim.
+                    </p>
+                    <p class="lead">
+                        <strong>Research Assistant</strong>, Korea University Business School <span class="text-muted">(Sep. 2024 – Feb. 2025)</span><br/>
+                        LLM-based extraction of corporate governance indicators under Prof. Woochan Kim.
+                    </p>
+                </section>
                 <!-- News -->
 <!--                 <hr>
                 <div>
                     <h3 class="subtitle">News</h3>
                     <p class="lead">
-                        <span class="font-weight-bold">[June 2019]</span> We will be presenting our work on few-shot colorization at CVPR, Thursday, June 20, 3:20pm.</br>
+                        <span class="font-weight-bold">[June 2019]</span> We will be presenting our work on few-shot colorization at CVPR, Thursday, June 20, 3:20pm.<br/>
                         <span class="font-weight-bold">[April 2019]</span> I started my internship at Clova AI Research, NAVER.
                     </p>
                 </div> -->
                 <!-- Papers -->
                 <hr>
                 <div>
-                    <h3 class="subtitle">Papers</h3>
-		    <!-- ORCA -->
-                    <div class="row">
-                        <div class="col-sm-4">
-                            <img src="images/orca-figure.png" alt="" class="paper-thumbnail">
-                        </div>
-                        <div class="col" style="margin-top: auto; margin-bottom: auto;">
+                    <h2 class="subtitle" id="publications">Papers</h2>
+                    <!-- UTIF -->
+                    <div class="row paper-entry" id="utif">
+                        <div class="col">
                             <p class="lead">
-                                <span class="font-weight-bold">ORCA: ORchestrating Causal Agent</span></br>
-                                Joanie Hayoun Chung, Sumin Lee, Sungbin Lim</br>
-                                <i>CHI 2026 Posters</i></br>
+                                <span class="font-weight-bold">When Does Text Help? Learning Predictive Utility for Text-Augmented Time-Series Forecasting</span><br/>
+                                <strong>Joanie Hayoun Chung</strong>, Seunghan Lee, Jun Seo, Minjae Kim, Jaehoon Lee, Junhyeok Kang, Sangjun Han, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Sungdong Yoo, Soonyoung Lee, Wonbin Ahn<br/>
+                                <i>AAAI Workshop on AI for Time Series Analysis, 2027</i><br/>
+                                Estimating the predictive value of textual context to improve time-series forecasts.<br/>
+                                <a href="https://arxiv.org/abs/2612.33984" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                                <a href="https://arxiv.org/pdf/2612.33984" target="_blank" rel="noopener noreferrer">[Paper]</a>
+                                <a href="https://github.com/jchung02/utif" target="_blank" rel="noopener noreferrer">[Code]</a>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- CKD-GP -->
+                    <div class="row paper-entry" id="ckd-gp">
+                        <div class="col">
+                            <p class="lead">
+                                <span class="font-weight-bold">Composite Kernel Decomposition of Gaussian Process for Time-Series Foundation Models</span><br/>
+                                Sangjun Han, Hyunoh Yeo, <strong>Joanie Hayoun Chung</strong>, Junhyeok Kang, Seunghan Lee, Jaehoon Lee, Jun Seo, Tae Yoon Lim, Dongwan Kang, Hwanil Choi, Minjae Kim, Sungdong Yoo, Soonyoung Lee, Wonbin Ahn<br/>
+                                <i>NeurIPS 2026 Workshop on Foundation Models for Temporal Systems: From Forecasting to World Modeling</i><br/>
+                                Efficient Gaussian process sampling for generating synthetic pretraining data for time-series foundation models.<br/>
+                                <a href="https://openreview.net/forum?id=8UB3aaDr0s" target="_blank" rel="noopener noreferrer">[OpenReview]</a>
+                                <a href="https://neurips.cc/virtual/2026/loc/sydney/175144" target="_blank" rel="noopener noreferrer">[NeurIPS]</a>
+                                <a href="https://neurips.cc/virtual/2026/workshop/137514" target="_blank" rel="noopener noreferrer">[Workshop]</a>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- SG-PVR -->
+                    <div class="row paper-entry" id="sg-pvr">
+                        <div class="col">
+                            <p class="lead">
+                                <span class="font-weight-bold">Plan-and-Verify Video Reward Reasoning with Spatio-Temporal Scene Graph Grounding</span><br/>
+                                Hyomin Kim, Junghye Kim, <strong>Joanie Hayoun Chung</strong>, Yoonjin Oh, Kyungjae Lee, Sungbin Lim, Sungwoong Kim<br/>
+                                <i>EMNLP 2026</i><br/>
+                                Improving text-to-video alignment through structured verification of prompt requirements against video scene graphs.<br/>
+                                <a href="https://arxiv.org/abs/2606.11838" target="_blank" rel="noopener noreferrer">[arXiv]</a>
+                                <a href="https://aclanthology.org/2026.emnlp-main.2257/" target="_blank" rel="noopener noreferrer">[ACL Anthology]</a>
+                                <a href="https://aclanthology.org/2026.emnlp-main.2257.pdf" target="_blank" rel="noopener noreferrer">[Paper]</a>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- ORCA -->
+                    <div class="row paper-entry" id="orca">
+                        <div class="col">
+                            <p class="lead">
+                                <span class="font-weight-bold">ORCA: ORchestrating Causal Agent</span><br/>
+                                <strong>Joanie Hayoun Chung</strong>, Sumin Lee, Sungbin Lim<br/>
+                                <i>CHI 2026 Posters</i><br/>
+                                Coordinating specialized agents and human feedback for reliable causal analysis on relational databases.<br/>
                                 <a href='papers/orca.pdf' target="_blank" rel="noopener noreferrer">[Paper]</a>
 		    		<a href='https://github.com/jchung02/ORCA'>[Code]</a> 
                             </p>
                         </div>
                     </div>
-            <!-- SciNO -->
-                    <div class="row">
-                        <div class="col-sm-4">
-                            <img src="images/scino.png" alt="" class="paper-thumbnail">
-                        </div>
-                        <div class="col" style="margin-top: auto; margin-bottom: auto;">
+                    <!-- SciNO -->
+                    <div class="row paper-entry" id="scino">
+                        <div class="col">
                             <p class="lead">
-                                <span class="font-weight-bold">Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery</span></br>
-                                Jiyeon Kang, Songseong Kim, Chanhui Lee, Doyeong Hwang, Joanie Hayoun Chung, Yunkyung Ko, Sumin Lee, Sungwoong Kim, Sungbin Lim</br>
-                                <i>NeurIPS 2025</i></br>
-                                <a href="https://arxiv.org/abs/2508.12650" target="_blank" rel="noopener noreferrer">[Link]</a>
+                                <span class="font-weight-bold">Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery</span><br/>
+                                Jiyeon Kang, Songseong Kim, Chanhui Lee, Doyeong Hwang, <strong>Joanie Hayoun Chung</strong>, Yunkyung Ko, Sumin Lee, Sungwoong Kim, Sungbin Lim<br/>
+                                <i>NeurIPS 2025</i><br/>
+                                Learning stable score derivatives with neural operators to improve causal ordering and discovery.<br/>
+                                <a href="https://arxiv.org/abs/2508.12650" target="_blank" rel="noopener noreferrer">[arXiv]</a>
                                 <a href="papers/scino.pdf" target="_blank" rel="noopener noreferrer">[Paper]</a>
                             </p>
                         </div>
@@ -150,10 +267,17 @@
                         I love traveling and binge watching Netflix!
                     </p>
                 </div> -->
+                <footer class="analytics-preferences" id="analytics-preferences" aria-label="Analytics and privacy">
+                    <p>This site uses Google Analytics, with your permission, to measure visits and traffic sources. Google uses cookies and device identifiers for these measurements. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses this data.</a></p>
+                    <button type="button" class="btn btn-outline-primary btn-sm" id="analytics-allow" hidden>Allow analytics</button>
+                    <button type="button" class="btn btn-outline-secondary btn-sm" id="analytics-decline" hidden>Decline analytics</button>
+                    <span id="analytics-status" role="status"></span>
+                </footer>
             </div>
             <div class="col-md-2"></div>
         </div>
     </div>
+    <script src="analytics.js" defer></script>
     <!-- Optional JavaScript -->
     <!-- jQuery first, then Popper.js, then Bootstrap JS -->
     <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
